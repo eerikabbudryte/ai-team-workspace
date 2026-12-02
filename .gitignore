@@ -1,0 +1,10 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local editor and operating system files
+.DS_Store
+.claude/settings.local.json
